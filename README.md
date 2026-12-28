@@ -6,16 +6,21 @@ running macOS Monterey or later.
 
 ## Install
 
-On Homebrew versions with mandatory tap trust, trust just this cask first.
+With [Homebrew](https://brew.sh/) installed on an Intel or Apple Silicon Mac
+running macOS Monterey or later, run this command in Terminal. No GitHub
+account is required.
+
+```sh
+brew install --cask stephane-archer/tap/fcp-library-cleaner
+```
+
+Homebrew [trusts this cask](https://docs.brew.sh/Tap-Trust#installing-from-a-tap)
+when you use its full name. To add the tap and grant trust explicitly, you
+can use these three commands instead on Homebrew 6 or later.
 
 ```sh
 brew tap stephane-archer/tap
 brew trust --cask stephane-archer/tap/fcp-library-cleaner
-```
-
-Install the app with the following command.
-
-```sh
 brew install --cask stephane-archer/tap/fcp-library-cleaner
 ```
 
