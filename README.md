@@ -6,6 +6,15 @@ running macOS Monterey or later.
 
 ## Install
 
+On Homebrew versions with mandatory tap trust, trust just this cask first.
+
+```sh
+brew tap stephane-archer/tap
+brew trust --cask stephane-archer/tap/fcp-library-cleaner
+```
+
+Install the app with the following command.
+
 ```sh
 brew install --cask stephane-archer/tap/fcp-library-cleaner
 ```
